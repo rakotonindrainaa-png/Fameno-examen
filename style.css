@@ -1,0 +1,125 @@
+/* LOKO SY RAFIKA - LOKO MADA SY USVP */
+:root {
+  --mada-red: #d32f2f;      /* Mena - Herim-po */
+  --mada-green: #2e7d32;    /* Maitso - Natiora */
+  --mada-white: #ffffff;
+  --mada-gold: #ffc107;     /* Or - Harena */
+  --dark-blue: #1a237e;     /* Bleu Marine ho an'ny USVP */
+  --light-gray: #f4f7f6;
+  --text-dark: #2c3e50;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+  font-family: 'Poppins', 'Segoe UI', sans-serif; 
+  line-height: 1.6; 
+  background-color: var(--light-gray); 
+  color: var(--text-dark); 
+}
+
+/* ====================
+   HEADER & NAVIGATION
+==================== */
+header { 
+  background: var(--mada-white); 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 1rem 8%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  position: sticky; top: 0; z-index: 1000;
+}
+
+header .logo { font-size: 1.7rem; font-weight: 900; color: var(--mada-green); text-decoration: none; }
+header .logo span { color: var(--mada-red); }
+
+nav a { 
+  text-decoration: none; 
+  color: var(--text-dark); 
+  font-weight: 600; 
+  margin-left: 20px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: 0.3s ease;
+}
+nav a:hover { color: var(--mada-red); border-bottom: 2px solid var(--mada-red); }
+
+/* ====================
+   PAGE PRÉSENTATION (USVP)
+==================== */
+.presentation-container { max-width: 1000px; margin: 20px auto; padding: 30px; }
+.presentation-card { 
+  background: white; 
+  padding: 40px; 
+  border-radius: 40px; 
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  border-top: 20px solid var(--dark-blue);
+  text-align: center;
+}
+.presentation-header img { width: 190px; margin-bottom: 10px; }
+.presentation-header h1 { color: var(--dark-blue); margin-bottom: 5px; }
+.presentation-header h2 { color: var(--mada-red); font-weight: 300; margin-bottom: 30px; }
+
+.project-title { 
+  background: var(--mada-green); color: white; 
+  display: inline-block; padding: 8px 25px; 
+  border-radius: 50px; font-weight: bold; margin-bottom: 20px;
+}
+.presentation-membres ul { 
+  list-style: none; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin: 25px 0;
+}
+.presentation-membres li { background: #f0f0f0; padding: 10px 20px; border-radius: 8px; font-weight: 600; }
+
+/* ====================
+   HERO SECTION (INDEX)
+==================== */
+.hero { 
+  height: 80vh;
+  border-radius: 30px;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url(fameno.jpg);
+  background-size: cover; background-position: center;
+  display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+}
+.hero-content h1 { font-size: 3.5rem; margin-bottom: 20px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+.hero-profil { width: 130px; height: 130px; border-radius: 50%; border: 4px solid var(--mada-gold); margin-bottom: 15px; }
+
+/* ====================
+   CARDS & SECTIONS
+==================== */
+section { padding: 60px 10%; text-align: center; }
+h2 { margin-bottom: 40px; font-size: 2.5rem; color: var(--dark-blue); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.card { 
+  background: white; border-radius: 40px; overflow: hidden; 
+  transition: 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.08); 
+}
+.card:hover { transform: translateY(-10px); }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card h3 { padding: 15px; color: var(--mada-green); }
+.card p { padding: 0 15px 20px; font-size: 0.95rem; }
+
+/* BOUTONS */
+.btn { 
+  background: var(--mada-red); color: white !important; 
+  text-decoration: none; padding: 12px 35px; 
+  border-radius: 50px; font-weight: bold; transition: 0.3s;
+}
+.btn:hover { background: var(--mada-green); transform: scale(1.05); }
+
+/* FORMULAIRE */
+form { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+input, textarea { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; font-family: inherit; }
+button { width: 100%; padding: 12px; border: none; background: var(--mada-green); color: white; font-weight: bold; border-radius: 8px; cursor: pointer; }
+
+/* FOOTER */
+footer { background: #1a1a1a; color: #999; padding: 40px; text-align: center; margin-top: 50px; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  header { flex-direction: column; }
+  nav { margin-top: 15px; }
+  nav a { margin: 0 10px; font-size: 0.8rem; }
+  .hero-content h1 { font-size: 2.2rem; }
+}
